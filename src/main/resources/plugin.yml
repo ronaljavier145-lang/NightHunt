@@ -1,0 +1,18 @@
+name: NightHunt
+version: '${project.version}'
+main: net.nightfox.nighthunt.NightHuntPlugin
+api-version: "1.21"
+softdepend: [PlaceholderAPI]
+description: Cabezas escondidas por el mapa con premios por cantidad
+commands:
+  nighthunt:
+    aliases: [nhunt, hunt]
+    description: Cabezas escondidas
+    usage: /<command>
+permissions:
+  nighthunt.use:
+    description: Ver tu progreso y el ranking
+    default: true
+  nighthunt.admin:
+    description: Poner, quitar y administrar cabezas
+    default: op

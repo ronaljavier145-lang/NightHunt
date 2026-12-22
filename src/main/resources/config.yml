@@ -1,0 +1,101 @@
+prefix: "<gradient:#f59e0b:#ef4444><bold>NightHunt</bold></gradient> <dark_gray>»</dark_gray>"
+
+default-theme: clasico
+
+themes:
+  clasico:
+    - "http://textures.minecraft.net/texture/2e10ac999703c735bf7ba6da63f9842d415c5bde07a742f96f3060e11ccfa6c6"
+    - "http://textures.minecraft.net/texture/407c0d34f90548abf94040e5167c1e07c3427b920f66680d7356e23e11c1a77f"
+    - "http://textures.minecraft.net/texture/b162d72d8d576d9bbb81c9aedc690617416dedc95ccf17f794580ca674942a65"
+    - "http://textures.minecraft.net/texture/758305e527fcf08525fdff07e4cd6e79774acdd426cc27327d45df8a5ff86419"
+    - "http://textures.minecraft.net/texture/ec241a597c285e104c271196d785db4cd0110a40c8f8e5d354c5644159567c9d"
+  navidad:
+    - "http://textures.minecraft.net/texture/2e10ac999703c735bf7ba6da63f9842d415c5bde07a742f96f3060e11ccfa6c6"
+    - "http://textures.minecraft.net/texture/407c0d34f90548abf94040e5167c1e07c3427b920f66680d7356e23e11c1a77f"
+    - "http://textures.minecraft.net/texture/758305e527fcf08525fdff07e4cd6e79774acdd426cc27327d45df8a5ff86419"
+    - "http://textures.minecraft.net/texture/ec241a597c285e104c271196d785db4cd0110a40c8f8e5d354c5644159567c9d"
+  halloween:
+    - "http://textures.minecraft.net/texture/b162d72d8d576d9bbb81c9aedc690617416dedc95ccf17f794580ca674942a65"
+    - "http://textures.minecraft.net/texture/22795c3c6f36d67decf9a3195e128040bec5226b055f2b16d46fa19a9180e023"
+    - "http://textures.minecraft.net/texture/d97e4259379a06f24843c1bb42f2df35c13f801ad079f715bded488db8f57c3"
+    - "http://textures.minecraft.net/texture/f61a49541a836aa8f4f76e0d4cb2ff04888c62f9411ea10cbacf1f2a54424240"
+    - "http://textures.minecraft.net/texture/4a4e42eb15a08813a6a6f61f10aa288019fa0fae106a2953ddb46f77ee2d77f"
+  monstruos:
+    - "http://textures.minecraft.net/texture/ba5e95735a3f3772b1b485e1502807ae396a72c61bfd36ab41fa71bec2f64aa2"
+    - "http://textures.minecraft.net/texture/1b09a3752510e914b0bdc9096b392bb359f7a8e8a9566a02e7f66faff8d6f89e"
+    - "http://textures.minecraft.net/texture/d06e342f90ec538aaa1552b224f264a040840902e126d91ece6139aa5b3c7cc3"
+    - "http://textures.minecraft.net/texture/86c27b013f1bf3344869e81e5c610027bc45ec5b79514fdc96e01df1b7e3a387"
+    - "http://textures.minecraft.net/texture/d97e4259379a06f24843c1bb42f2df35c13f801ad079f715bded488db8f57c3"
+  granja:
+    - "http://textures.minecraft.net/texture/a562a37b871f964bfc3e1311ea672aaa03984a5dc472154a34dc25af157e382b"
+    - "http://textures.minecraft.net/texture/d0e4e6fbf5f3dcf94422a1f319448f152369d179dbfbcdf00e5bfe8495fa977"
+    - "http://textures.minecraft.net/texture/7ca38ccf417e99ca9d47eeb15a8a30edb1507aa52b678c220c717c474aa6fe3e"
+    - "http://textures.minecraft.net/texture/916b8e98389c541bb36453850bcbd1f7bc5a57da62dcc505060409737ec5b72a"
+    - "http://textures.minecraft.net/texture/8092d760c453625594662c9fc868152a01a1f6f8d6137fb868da5a95bbd1f58"
+    - "http://textures.minecraft.net/texture/b4bd832813ac38e68648938d7a32f6ba29801aaf317404367f214b78b4d4754c"
+
+sounds:
+  found: "entity.player.levelup"
+  reward: "ui.toast.challenge_complete"
+  already: "block.note_block.bass"
+
+each-head: []
+
+rewards:
+  "10":
+    message: "<gold>✦ <yellow>¡Llegaste a <white><count></white> cabezas! <gray>Recibes tu premio."
+    broadcast: "<prefix> <white><player></white> <gray>ya encontró <gold><count></gold> cabezas."
+    commands:
+      - "give {player} diamond 5"
+  "20":
+    message: "<gold>✦ <yellow>¡Llegaste a <white><count></white> cabezas! <gray>Recibes tu premio."
+    broadcast: "<prefix> <white><player></white> <gray>ya encontró <gold><count></gold> cabezas."
+    commands:
+      - "give {player} diamond 15"
+
+messages:
+  found-title: "<gradient:#f59e0b:#ef4444><bold>¡Cabeza!</bold></gradient>"
+  found-subtitle: "<yellow><found> <dark_gray>/</dark_gray> <gold><total></gold> <bar>"
+  found-chat: "<prefix> <gray>Encontraste una cabeza. Llevas <yellow><found></yellow><dark_gray>/</dark_gray><gold><total></gold>."
+  next-reward: "<prefix> <gray>Te faltan <white><missing></white> para el premio de <gold><next></gold> cabezas."
+  already: "<prefix> <red>Esta cabeza ya la encontraste."
+  complete: "<prefix> <green>¡Encontraste todas las cabezas!"
+  no-permission: "<prefix> <red>No tienes permiso para eso."
+  players-only: "<prefix> <red>Este comando solo lo puede usar un jugador."
+  placed: "<prefix> <green>Cabeza <white><id></white> puesta. <gray>Hay <white><total></white> en el mapa."
+  removed: "<prefix> <green>Cabeza <white><id></white> quitada. <gray>Quedan <white><total></white>."
+  not-a-head: "<prefix> <red>Mira directamente una cabeza de NightHunt."
+  cant-place: "<prefix> <red>No se puede poner ahí. Mira un bloque y deja espacio libre delante."
+  skinned: "<prefix> <green>Cabeza <white><id></white> cambiada al tema <gold><theme></gold>."
+  theme-applied: "<prefix> <green>Tema <gold><theme></gold> aplicado a <white><count></white> cabezas."
+  bad-theme: "<prefix> <red>Ese tema no existe. Temas: <white><themes></white>."
+  bad-index: "<prefix> <red>Ese número no existe en el tema. Hay <white><max></white>."
+  no-head-here: "<prefix> <red>No se pudo cambiar: esa cabeza no está cargada o ya no hay una cabeza ahí."
+  themes-header: "<newline><gradient:#f59e0b:#ef4444><bold>✦ NightHunt</bold></gradient> <dark_gray>· <gray>Temas"
+  themes-entry: "<gold>▸ <white><theme> <dark_gray>- <gray><count> texturas"
+  no-heads: "<prefix> <gray>Todavía no hay cabezas puestas."
+  unknown-player: "<prefix> <red>No conozco a ese jugador."
+  reset-done: "<prefix> <green>Progreso de <white><player></white> borrado."
+  teleported: "<prefix> <green>Teletransportado a la cabeza <white><id></white>."
+  not-found: "<prefix> <red>Esa cabeza no existe."
+  reloaded: "<prefix> <green>Configuración recargada. <gray>Cabezas: <white><total></white>."
+  progress: "<prefix> <white><player></white> <gray>lleva <yellow><found></yellow><dark_gray>/</dark_gray><gold><total></gold> <bar>"
+  top-header: "<newline><gradient:#f59e0b:#ef4444><bold>✦ NightHunt</bold></gradient> <dark_gray>· <gray>Los que más cabezas tienen"
+  top-entry: "<gold><pos>. <white><player> <dark_gray>- <yellow><found>"
+  list-header: "<newline><gradient:#f59e0b:#ef4444><bold>✦ NightHunt</bold></gradient> <dark_gray>· <gray>Cabezas (<white><total></white>)"
+  list-entry: "<gold>▸ <white><id> <dark_gray>- <gray><world> <x> <y> <z> <aqua>[ir]"
+  usage: >-
+    <newline><gradient:#f59e0b:#ef4444><bold>✦ NightHunt</bold></gradient> <dark_gray>· <gray>Comandos
+    <newline><dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    <newline><gold>▸ <white>/hunt progress <aqua>[jugador] <dark_gray>- <gray>cuántas cabezas llevas
+    <newline><gold>▸ <white>/hunt top <dark_gray>- <gray>ranking
+    <newline><gold>▸ <white>/hunt place <aqua>[tema] [número] <dark_gray>- <gray>pone una cabeza donde miras
+    <newline><gold>▸ <white>/hunt skin <aqua>[id] [tema] [número] <dark_gray>- <gray>cambia una cabeza (sin id: la que miras)
+    <newline><gold>▸ <white>/hunt theme <aqua>[tema] <dark_gray>- <gray>cambia todas las cabezas a un tema
+    <newline><gold>▸ <white>/hunt themes <dark_gray>- <gray>lista los temas
+    <newline><gold>▸ <white>/hunt remove <dark_gray>- <gray>quita la cabeza que miras
+    <newline><gold>▸ <white>/hunt list <dark_gray>- <gray>lista las cabezas
+    <newline><gold>▸ <white>/hunt tp <aqua>[id] <dark_gray>- <gray>va a una cabeza
+    <newline><gold>▸ <white>/hunt reset <aqua>[jugador] <dark_gray>- <gray>borra su progreso
+    <newline><gold>▸ <white>/hunt reload <dark_gray>- <gray>recarga la configuración
+    <newline><dark_gray>━━━━━━━━━━━━━━━━━━━━━━━━━━━━
