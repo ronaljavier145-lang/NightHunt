@@ -30,6 +30,7 @@ Tu staff pone cabezas por el mapa. Los jugadores las buscan y les hacen clic. Ni
 *Al encontrar una cabeza sale el título, el progreso y la barra.*
 
 </div>
+
 ## 🚀 Características
 
 - 🔎 Cada cabeza se encuentra **una sola vez por jugador**
