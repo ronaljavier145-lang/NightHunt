@@ -17,6 +17,19 @@
 
 Tu staff pone cabezas por el mapa. Los jugadores las buscan y les hacen clic. NightHunt cuenta cuántas lleva cada uno y, al llegar a 10, 20 o los números que quieras, ejecuta el premio que tú decidas: rango, monedas, llaves, lo que sea.
 
+## 📸 Así se ve
+
+<div align="center">
+
+![Cabezas con distintos temas](imagenes/nighthunt-cabezas.png)
+
+*Una cabeza de cada tema: regalo, calavera y cofre.*
+
+![Cabeza encontrada](imagenes/nighthunt-encontrada.png)
+
+*Al encontrar una cabeza sale el título, el progreso y la barra.*
+
+</div>
 ## 🚀 Características
 
 - 🔎 Cada cabeza se encuentra **una sola vez por jugador**
